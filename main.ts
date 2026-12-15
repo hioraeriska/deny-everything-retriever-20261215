@@ -371,9 +371,9 @@ for (const [pxx, pyy, rot] of [[250, 930, 0.4], [330, 958, 0.2], [420, 936, 0.45
 // exhibit tag tied to the biggest pile
 capsule(806, 812, 852, 852, 5, INK);
 poly([[826, 838], [946, 838], [966, 872], [946, 908], [826, 908], [806, 872]], "#f4d35e");
-ellipse(836, 872, 9, 9, "#ffffff");
-arcLine(836, 872, 9, 9, 0, Math.PI * 2, 4, INK);
-text("EXHIBIT A", 894, 861, 18, INK, 5);
+ellipse(824, 872, 8, 8, "#ffffff");
+arcLine(824, 872, 8, 8, 0, Math.PI * 2, 4, INK);
+text("EXHIBIT A", 900, 861, 17, INK, 5);
 
 // ---------- the denial ----------
 poly([[470, 196], [548, 196], [520, 262]], "#ffffff");
